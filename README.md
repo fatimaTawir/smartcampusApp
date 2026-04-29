@@ -1,0 +1,33 @@
+# Smart Campus App
+
+A mobile app for university students to access timetables, receive push notifications, and manage their profile using Firebase.
+
+## Features
+- 🔐 **Authentication** – Firebase Auth (email/password)
+- 📅 **Timetable** – View weekly class schedule stored in Firestore
+- 🔔 **Push Notifications** – Real-time campus alerts via FCM
+- 👤 **User Profile** – Save and edit student details (name, course, year, student ID)
+- 📝 **Notes** – Simple note-taking feature
+
+## Tech Stack
+- **Language:** Java
+- **Database:** Cloud Firestore
+- **Authentication:** Firebase Auth
+- **Notifications:** Firebase Cloud Messaging
+- **Storage:** Firebase Storage
+
+## Setup
+1. Clone the repository
+2. Open in Android Studio
+3. Add your `google-services.json` (get from Firebase Console)
+4. Build and run
+
+## Screenshots
+<img width="363" height="833" alt="image" src="https://github.com/user-attachments/assets/51baeb37-f940-42bc-98c5-6a33690741b5" />
+
+
+## Author
+Fatima Tawir
+
+## License
+This project is for educational purposes.

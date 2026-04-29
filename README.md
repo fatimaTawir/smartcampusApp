@@ -25,7 +25,10 @@ A mobile app for university students to access timetables, receive push notifica
 ## Screenshots
 <img width="366" height="830" alt="image" src="https://github.com/user-attachments/assets/ac76faea-391d-4418-bffd-9a8a33332104" />
 
-<img width="363" height="833" alt="image" src="https://github.com/user-attachments/assets/51baeb37-f940-42bc-98c5-6a33690741b5" />
+<img width="361" height="838" alt="image" src="https://github.com/user-attachments/assets/28cb5d15-3653-4c56-bc6b-21ea18bbb7b6" />
+<img width="364" height="833" alt="image" src="https://github.com/user-attachments/assets/5feafde0-b223-4c88-9927-63950ab9b36f" />
+
+
 
 
 ## Author

@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F1F5F9">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1E3A8A"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvWelcome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Good morning! 👋"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/tvEmail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#BFDBFE"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/btnNotes"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:text="📚   Study Notes"
+                android:textSize="18sp"
+                android:backgroundTint="#2563EB"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="14dp"/>
+
+            <Button
+                android:id="@+id/btnEvents"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:text="📅   Campus Events"
+                android:textSize="18sp"
+                android:backgroundTint="#059669"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="14dp"/>
+
+            <Button
+                android:id="@+id/btnChat"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:text="💬   Student Chat"
+                android:textSize="18sp"
+                android:backgroundTint="#7C3AED"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="14dp"/>
+            <Button
+                android:id="@+id/btnTimetable"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:text="📊   Class Timetable"
+                android:textSize="18sp"
+                android:backgroundTint="#0369A1"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="14dp"/>
+            <Button
+                android:id="@+id/btnProfile"
+                android:layout_width="match_parent"
+                android:layout_height="72dp"
+                android:text="👤   My Profile"
+                android:textSize="18sp"
+                android:backgroundTint="#0F766E"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="14dp"/>
+
+            <Button
+                android:id="@+id/btnLogout"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Sign Out"
+                android:textSize="15sp"
+                android:backgroundTint="#64748B"
+                android:textColor="#FFFFFF"/>
+
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

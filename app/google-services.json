@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "700590717718",
+    "project_id": "smartcampusapp-4b621",
+    "storage_bucket": "smartcampusapp-4b621.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:700590717718:android:a2f93bdc985a9f5dc82e37",
+        "android_client_info": {
+          "package_name": "com.example.smartcampusapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQJU2NltyHDcaRGbGUcU-MV5iL8C3b11s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
